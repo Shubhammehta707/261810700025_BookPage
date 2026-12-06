@@ -1,0 +1,90 @@
+/* Body */
+body {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+    background-color: rgb(243, 243, 241);
+    margin: 20px;
+    text-align: left;
+}
+
+/* Header */
+#site-header {
+    background-color: white;
+    color: black;
+    text-align: left;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Main heading - Center */
+h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+/* Section headings - Right */
+h2 {
+    text-align: right;
+    text-decoration: underline dotted;
+}
+
+/* Book cards */
+.book-card {
+    background-color: white;
+    width: 30%;
+    padding: 15px;
+    margin: 10px;
+    border: 3px dashed #ddd;
+    border-radius: 12px;
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+
+/* Book prices */
+.book-card strong {
+    color: hsl(220, 70%, 45%);
+    font-size: 1.2rem;
+}
+
+/* Contact list */
+.contact-list {
+    list-style-type: square;
+}
+
+.contact-list li {
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+button {
+    background-color: rgb(38, 59, 94);
+    color: white;
+    padding: 0.7em 1.2em;
+    border: 2px solid #263b5e;
+    border-radius: 8px;
+    margin: 5px 5px 5px 0;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+    background-color: white;
+    color: #263b5e;
+}
+
+/* Footer */
+footer {
+    text-align: left;
+    margin-top: 25px;
+}
+
+footer p {
+    font-style: italic;
+}
+
+.book-card h3 {
+    color: #1466a3;
+}
