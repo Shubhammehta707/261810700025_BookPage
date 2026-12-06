@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PageNest | Sample Bookstore Page</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Internal CSS -->
+    <style>
+        footer p {
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <header id="site-header">
+        <h1>PageNest</h1>
+        <p>Your imaginary corner for good books.</p>
+
+        <section>
+    <h2>About the Store</h2>
+
+    <p>
+        Enjoy <strong>Free delivery on your 1st order</strong>!
+        A good book is <em>always</em> a good friend.
+    </p>
+
+    <p>
+        <span lang="hi">पुस्तक ही सच्चा मित्र है।</span>
+    </p>
+
+    <p>
+        <small>
+            This is a practice page and
+            <strong>does not sell real books</strong>.
+        </small>
+    </p>
+        </section>
+
+    <!-- Featured Books Section -->
+    <section>
+    <h2>Featured Books</h2>
+
+    <div class="book-card">
+        <h3><i class="fas fa-book"></i> The Little Coder</h3>
+        <p>A beginner-friendly guide to programming.</p>
+        <strong>₹ 199</strong>
+    </div>
+
+    <div class="book-card">
+        <h3><i class="fas fa-book"></i> Chemistry Made Easy</h3>
+        <p>Learn chemistry concepts like H<sub>2</sub>SO<sub>4</sub> easily.</p>
+        <strong>₹ 249</strong>
+    </div>
+
+    <div class="book-card">
+        <h3 style="color: purple;">
+            <i class="fas fa-book"></i> Maths Magic
+        </h3>
+        <p>Explore mathematical expressions like x<sup>3</sup> + y<sup>3</sup>.</p>
+        <strong>₹ 299</strong>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section>
+    <h2>Contact</h2>
+
+    <ul>
+        <li>Email: books@example.com</li>
+        <li>Phone: 00000 00000</li>
+        <li>Address: Shop No. 0</li>
+    </ul>
+
+    <button>Browse Books</button>
+    <button>View Offers</button>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© PageNest — practice page by Shubham Mehta.</p>
+</footer>
+    </header>
+</body>
+</html>
+
+<!--
+Task 7: Inline CSS wins over external CSS because inline styles have higher priority.
+
+Task 8: The live padding change disappeared after refreshing because DevTools changes are temporary and were not saved in style.css.
+-->
